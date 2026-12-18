@@ -1,0 +1,341 @@
+id_negocio,data_criacao,sdr,origem,etapa,valor
+1001,2026-11-01,Carla,Google Ads,Novo,0.0
+1002,2026-11-01,Ana,Meta Ads,Novo,0.0
+1003,2026-11-01,Ana,Meta Ads,Reunião marcada,0.0
+1004,2026-11-01,Bruno,Meta Ads,Novo,0.0
+1005,2026-11-01,Elisa,Orgânico,Reunião marcada,0.0
+1006,2026-11-01,Elisa,Indicação,Novo,0.0
+1007,2026-11-01,Bruno,Orgânico,Ganho,833.79
+1008,2026-11-01,Bruno,Google Ads,Contato feito,0.0
+1009,2026-11-01,Carla,Meta Ads,Perdido,0.0
+1010,2026-11-02,Carla,Indicação,Contato feito,0.0
+1011,2026-11-02,Ana,Orgânico,Reunião marcada,0.0
+1012,2026-11-02,Diego,Meta Ads,Reunião marcada,0.0
+1013,2026-11-02,Elisa,Indicação,Reunião marcada,0.0
+1014,2026-11-02,Ana,Meta Ads,Reunião marcada,0.0
+1015,2026-11-02,Carla,Meta Ads,Reunião marcada,0.0
+1016,2026-11-02,Diego,Indicação,Ganho,5305.72
+1017,2026-11-02,Carla,Google Ads,Contato feito,0.0
+1018,2026-11-02,Bruno,Indicação,Contato feito,0.0
+1019,2026-11-03,Bruno,Google Ads,Reunião marcada,0.0
+1020,2026-11-03,Diego,Indicação,Novo,0.0
+1021,2026-11-03,Elisa,Google Ads,Perdido,0.0
+1022,2026-11-03,Ana,Google Ads,Proposta,5182.83
+1023,2026-11-03,Diego,Indicação,Ganho,4986.24
+1024,2026-11-03,Elisa,Indicação,Novo,0.0
+1025,2026-11-03,Diego,Orgânico,Novo,0.0
+1026,2026-11-03,Diego,Google Ads,Perdido,0.0
+1027,2026-11-03,Bruno,Indicação,Contato feito,0.0
+1028,2026-11-04,Diego,Indicação,Perdido,0.0
+1029,2026-11-04,Bruno,Orgânico,Novo,0.0
+1030,2026-11-04,Ana,Meta Ads,Novo,0.0
+1031,2026-11-04,Bruno,Orgânico,Novo,0.0
+1032,2026-11-04,Diego,Orgânico,Reunião marcada,0.0
+1033,2026-11-04,Diego,Indicação,Reunião marcada,0.0
+1034,2026-11-04,Ana,Meta Ads,Perdido,0.0
+1035,2026-11-04,Carla,Indicação,Proposta,3592.25
+1036,2026-11-04,Diego,Google Ads,Novo,0.0
+1037,2026-11-04,Carla,Google Ads,Contato feito,0.0
+1038,2026-11-04,Ana,Indicação,Reunião marcada,0.0
+1039,2026-11-04,Bruno,Google Ads,Ganho,3439.85
+1040,2026-11-04,Bruno,Meta Ads,Contato feito,0.0
+1041,2026-11-04,Diego,Meta Ads,Reunião marcada,0.0
+1042,2026-11-05,Carla,Google Ads,Perdido,0.0
+1043,2026-11-05,Elisa,Meta Ads,Novo,0.0
+1044,2026-11-05,Diego,Meta Ads,Novo,0.0
+1045,2026-11-05,Elisa,Google Ads,Perdido,0.0
+1046,2026-11-05,Diego,Google Ads,Novo,0.0
+1047,2026-11-05,Elisa,Orgânico,Contato feito,0.0
+1048,2026-11-05,Elisa,Google Ads,Perdido,0.0
+1049,2026-11-05,Carla,Orgânico,Proposta,2874.76
+1050,2026-11-05,Diego,Meta Ads,Perdido,0.0
+1051,2026-11-06,Carla,Meta Ads,Novo,0.0
+1052,2026-11-06,Bruno,Google Ads,Reunião marcada,0.0
+1053,2026-11-06,Ana,Google Ads,Novo,0.0
+1054,2026-11-06,Ana,Indicação,Novo,0.0
+1055,2026-11-06,Bruno,Indicação,Novo,0.0
+1056,2026-11-06,Bruno,Google Ads,Reunião marcada,0.0
+1057,2026-11-06,Elisa,Orgânico,Proposta,5388.39
+1058,2026-11-06,Diego,Orgânico,Novo,0.0
+1059,2026-11-06,Ana,Orgânico,Novo,0.0
+1060,2026-11-06,Diego,Orgânico,Contato feito,0.0
+1061,2026-11-06,Ana,Meta Ads,Ganho,1081.69
+1062,2026-11-07,Ana,Google Ads,Proposta,4963.08
+1063,2026-11-07,Elisa,Orgânico,Novo,0.0
+1064,2026-11-07,Bruno,Indicação,Novo,0.0
+1065,2026-11-07,Ana,Orgânico,Contato feito,0.0
+1066,2026-11-07,Ana,Meta Ads,Ganho,5251.03
+1067,2026-11-07,Elisa,Meta Ads,Reunião marcada,0.0
+1068,2026-11-07,Bruno,Google Ads,Perdido,0.0
+1069,2026-11-07,Diego,Google Ads,Contato feito,0.0
+1070,2026-11-07,Bruno,Orgânico,Ganho,5492.7
+1071,2026-11-07,Diego,Indicação,Novo,0.0
+1072,2026-11-07,Diego,Indicação,Perdido,0.0
+1073,2026-11-07,Elisa,Orgânico,Contato feito,0.0
+1074,2026-11-07,Carla,Google Ads,Novo,0.0
+1075,2026-11-07,Elisa,Meta Ads,Perdido,0.0
+1076,2026-11-08,Elisa,Orgânico,Novo,0.0
+1077,2026-11-08,Elisa,Google Ads,Reunião marcada,0.0
+1078,2026-11-08,Elisa,Meta Ads,Novo,0.0
+1079,2026-11-08,Ana,Google Ads,Ganho,1156.31
+1080,2026-11-08,Elisa,Google Ads,Contato feito,0.0
+1081,2026-11-08,Ana,Meta Ads,Reunião marcada,0.0
+1082,2026-11-08,Elisa,Indicação,Contato feito,0.0
+1083,2026-11-08,Bruno,Indicação,Perdido,0.0
+1084,2026-11-08,Diego,Google Ads,Novo,0.0
+1085,2026-11-08,Carla,Orgânico,Reunião marcada,0.0
+1086,2026-11-08,Ana,Meta Ads,Contato feito,0.0
+1087,2026-11-08,Elisa,Meta Ads,Contato feito,0.0
+1088,2026-11-08,Bruno,Indicação,Novo,0.0
+1089,2026-11-09,Ana,Google Ads,Perdido,0.0
+1090,2026-11-09,Bruno,Orgânico,Contato feito,0.0
+1091,2026-11-09,Elisa,Meta Ads,Ganho,4458.41
+1092,2026-11-09,Elisa,Indicação,Reunião marcada,0.0
+1093,2026-11-09,Ana,Google Ads,Perdido,0.0
+1094,2026-11-09,Ana,Google Ads,Contato feito,0.0
+1095,2026-11-09,Elisa,Google Ads,Contato feito,0.0
+1096,2026-11-09,Carla,Orgânico,Proposta,1858.71
+1097,2026-11-09,Ana,Meta Ads,Contato feito,0.0
+1098,2026-11-09,Carla,Meta Ads,Reunião marcada,0.0
+1099,2026-11-10,Bruno,Indicação,Contato feito,0.0
+1100,2026-11-10,Diego,Orgânico,Novo,0.0
+1101,2026-11-10,Ana,Meta Ads,Reunião marcada,0.0
+1102,2026-11-10,Bruno,Meta Ads,Perdido,0.0
+1103,2026-11-10,Bruno,Orgânico,Ganho,3829.05
+1104,2026-11-10,Carla,Indicação,Novo,0.0
+1105,2026-11-10,Ana,Indicação,Perdido,0.0
+1106,2026-11-10,Bruno,Meta Ads,Novo,0.0
+1107,2026-11-11,Diego,Google Ads,Proposta,5397.5
+1108,2026-11-11,Bruno,Google Ads,Perdido,0.0
+1109,2026-11-11,Bruno,Orgânico,Perdido,0.0
+1110,2026-11-11,Carla,Orgânico,Novo,0.0
+1111,2026-11-11,Bruno,Indicação,Ganho,5293.13
+1112,2026-11-11,Ana,Orgânico,Novo,0.0
+1113,2026-11-11,Bruno,Google Ads,Ganho,5264.68
+1114,2026-11-11,Carla,Google Ads,Ganho,3193.58
+1115,2026-11-11,Bruno,Orgânico,Novo,0.0
+1116,2026-11-11,Ana,Indicação,Contato feito,0.0
+1117,2026-11-11,Elisa,Orgânico,Contato feito,0.0
+1118,2026-11-11,Elisa,Indicação,Reunião marcada,0.0
+1119,2026-11-11,Ana,Indicação,Perdido,0.0
+1120,2026-11-12,Carla,Meta Ads,Reunião marcada,0.0
+1121,2026-11-12,Diego,Indicação,Novo,0.0
+1122,2026-11-12,Elisa,Meta Ads,Proposta,2431.12
+1123,2026-11-12,Elisa,Google Ads,Contato feito,0.0
+1124,2026-11-12,Diego,Meta Ads,Contato feito,0.0
+1125,2026-11-12,Elisa,Google Ads,Reunião marcada,0.0
+1126,2026-11-12,Ana,Indicação,Contato feito,0.0
+1127,2026-11-12,Ana,Indicação,Reunião marcada,0.0
+1128,2026-11-12,Diego,Indicação,Reunião marcada,0.0
+1129,2026-11-12,Carla,Google Ads,Contato feito,0.0
+1130,2026-11-13,Diego,Google Ads,Contato feito,0.0
+1131,2026-11-13,Carla,Orgânico,Reunião marcada,0.0
+1132,2026-11-13,Ana,Indicação,Reunião marcada,0.0
+1133,2026-11-13,Diego,Indicação,Contato feito,0.0
+1134,2026-11-13,Diego,Google Ads,Contato feito,0.0
+1135,2026-11-13,Bruno,Meta Ads,Reunião marcada,0.0
+1136,2026-11-13,Elisa,Indicação,Contato feito,0.0
+1137,2026-11-13,Bruno,Indicação,Novo,0.0
+1138,2026-11-13,Bruno,Google Ads,Novo,0.0
+1139,2026-11-13,Bruno,Orgânico,Novo,0.0
+1140,2026-11-13,Ana,Orgânico,Reunião marcada,0.0
+1141,2026-11-14,Elisa,Google Ads,Perdido,0.0
+1142,2026-11-14,Diego,Google Ads,Proposta,2796.69
+1143,2026-11-14,Ana,Meta Ads,Novo,0.0
+1144,2026-11-14,Elisa,Orgânico,Proposta,1937.97
+1145,2026-11-14,Bruno,Meta Ads,Novo,0.0
+1146,2026-11-14,Diego,Indicação,Contato feito,0.0
+1147,2026-11-14,Diego,Orgânico,Perdido,0.0
+1148,2026-11-14,Bruno,Orgânico,Ganho,3648.93
+1149,2026-11-14,Bruno,Indicação,Contato feito,0.0
+1150,2026-11-14,Bruno,Indicação,Proposta,3510.76
+1151,2026-11-14,Carla,Google Ads,Contato feito,0.0
+1152,2026-11-14,Carla,Meta Ads,Contato feito,0.0
+1153,2026-11-14,Bruno,Orgânico,Novo,0.0
+1154,2026-11-14,Ana,Orgânico,Proposta,4473.38
+1155,2026-11-15,Diego,Orgânico,Contato feito,0.0
+1156,2026-11-15,Diego,Orgânico,Novo,0.0
+1157,2026-11-15,Elisa,Meta Ads,Perdido,0.0
+1158,2026-11-15,Diego,Orgânico,Ganho,4781.09
+1159,2026-11-15,Carla,Indicação,Novo,0.0
+1160,2026-11-15,Diego,Google Ads,Proposta,5237.93
+1161,2026-11-15,Carla,Orgânico,Contato feito,0.0
+1162,2026-11-15,Diego,Indicação,Contato feito,0.0
+1163,2026-11-15,Diego,Google Ads,Reunião marcada,0.0
+1164,2026-11-15,Elisa,Meta Ads,Ganho,5581.62
+1165,2026-11-15,Elisa,Meta Ads,Perdido,0.0
+1166,2026-11-15,Diego,Google Ads,Novo,0.0
+1167,2026-11-15,Carla,Orgânico,Ganho,1744.99
+1168,2026-11-15,Diego,Indicação,Contato feito,0.0
+1169,2026-11-16,Diego,Indicação,Proposta,2771.46
+1170,2026-11-16,Elisa,Meta Ads,Ganho,3245.6
+1171,2026-11-16,Carla,Google Ads,Perdido,0.0
+1172,2026-11-16,Ana,Meta Ads,Reunião marcada,0.0
+1173,2026-11-16,Bruno,Meta Ads,Perdido,0.0
+1174,2026-11-16,Bruno,Google Ads,Reunião marcada,0.0
+1175,2026-11-16,Ana,Google Ads,Contato feito,0.0
+1176,2026-11-16,Carla,Indicação,Contato feito,0.0
+1177,2026-11-16,Elisa,Meta Ads,Novo,0.0
+1178,2026-11-16,Carla,Meta Ads,Proposta,1651.58
+1179,2026-11-16,Carla,Orgânico,Reunião marcada,0.0
+1180,2026-11-16,Bruno,Meta Ads,Contato feito,0.0
+1181,2026-11-16,Bruno,Meta Ads,Reunião marcada,0.0
+1182,2026-11-17,Ana,Meta Ads,Ganho,3922.14
+1183,2026-11-17,Diego,Indicação,Contato feito,0.0
+1184,2026-11-17,Carla,Meta Ads,Novo,0.0
+1185,2026-11-17,Ana,Orgânico,Ganho,5076.12
+1186,2026-11-17,Diego,Google Ads,Perdido,0.0
+1187,2026-11-17,Elisa,Indicação,Contato feito,0.0
+1188,2026-11-17,Elisa,Orgânico,Reunião marcada,0.0
+1189,2026-11-17,Elisa,Indicação,Contato feito,0.0
+1190,2026-11-17,Bruno,Meta Ads,Contato feito,0.0
+1191,2026-11-17,Diego,Google Ads,Contato feito,0.0
+1192,2026-11-17,Diego,Indicação,Proposta,3763.22
+1193,2026-11-17,Carla,Google Ads,Novo,0.0
+1194,2026-11-18,Carla,Indicação,Novo,0.0
+1195,2026-11-18,Elisa,Indicação,Contato feito,0.0
+1196,2026-11-18,Elisa,Google Ads,Reunião marcada,0.0
+1197,2026-11-18,Diego,Orgânico,Novo,0.0
+1198,2026-11-18,Bruno,Orgânico,Reunião marcada,0.0
+1199,2026-11-18,Diego,Orgânico,Reunião marcada,0.0
+1200,2026-11-18,Bruno,Orgânico,Proposta,1283.88
+1201,2026-11-18,Elisa,Indicação,Proposta,2392.27
+1202,2026-11-18,Elisa,Indicação,Contato feito,0.0
+1203,2026-11-18,Elisa,Indicação,Contato feito,0.0
+1204,2026-11-18,Diego,Indicação,Contato feito,0.0
+1205,2026-11-18,Bruno,Meta Ads,Contato feito,0.0
+1206,2026-11-18,Elisa,Google Ads,Proposta,2440.85
+1207,2026-11-18,Diego,Indicação,Novo,0.0
+1208,2026-11-18,Elisa,Indicação,Proposta,5878.36
+1209,2026-11-19,Carla,Google Ads,Ganho,2340.48
+1210,2026-11-19,Elisa,Google Ads,Contato feito,0.0
+1211,2026-11-19,Ana,Indicação,Contato feito,0.0
+1212,2026-11-19,Diego,Meta Ads,Proposta,1456.65
+1213,2026-11-19,Diego,Orgânico,Ganho,3785.13
+1214,2026-11-19,Bruno,Meta Ads,Contato feito,0.0
+1215,2026-11-19,Diego,Meta Ads,Contato feito,0.0
+1216,2026-11-19,Ana,Meta Ads,Ganho,2883.68
+1217,2026-11-19,Elisa,Indicação,Novo,0.0
+1218,2026-11-20,Ana,Orgânico,Perdido,0.0
+1219,2026-11-20,Elisa,Google Ads,Reunião marcada,0.0
+1220,2026-11-20,Diego,Indicação,Proposta,2777.97
+1221,2026-11-20,Carla,Meta Ads,Ganho,5948.16
+1222,2026-11-20,Ana,Google Ads,Reunião marcada,0.0
+1223,2026-11-20,Carla,Meta Ads,Reunião marcada,0.0
+1224,2026-11-20,Bruno,Meta Ads,Novo,0.0
+1225,2026-11-20,Diego,Orgânico,Novo,0.0
+1226,2026-11-20,Ana,Google Ads,Proposta,3243.54
+1227,2026-11-21,Diego,Meta Ads,Proposta,4455.54
+1228,2026-11-21,Elisa,Google Ads,Proposta,5604.34
+1229,2026-11-21,Elisa,Google Ads,Contato feito,0.0
+1230,2026-11-21,Carla,Google Ads,Reunião marcada,0.0
+1231,2026-11-21,Bruno,Indicação,Novo,0.0
+1232,2026-11-21,Elisa,Indicação,Reunião marcada,0.0
+1233,2026-11-21,Diego,Indicação,Contato feito,0.0
+1234,2026-11-21,Elisa,Orgânico,Proposta,5701.92
+1235,2026-11-21,Elisa,Meta Ads,Contato feito,0.0
+1236,2026-11-21,Carla,Indicação,Perdido,0.0
+1237,2026-11-21,Bruno,Meta Ads,Novo,0.0
+1238,2026-11-21,Carla,Meta Ads,Perdido,0.0
+1239,2026-11-22,Diego,Indicação,Contato feito,0.0
+1240,2026-11-22,Elisa,Orgânico,Novo,0.0
+1241,2026-11-22,Diego,Meta Ads,Reunião marcada,0.0
+1242,2026-11-22,Diego,Indicação,Contato feito,0.0
+1243,2026-11-22,Ana,Google Ads,Contato feito,0.0
+1244,2026-11-22,Diego,Indicação,Contato feito,0.0
+1245,2026-11-22,Diego,Meta Ads,Reunião marcada,0.0
+1246,2026-11-22,Carla,Indicação,Contato feito,0.0
+1247,2026-11-22,Diego,Meta Ads,Contato feito,0.0
+1248,2026-11-22,Elisa,Orgânico,Reunião marcada,0.0
+1249,2026-11-23,Elisa,Indicação,Novo,0.0
+1250,2026-11-23,Diego,Orgânico,Reunião marcada,0.0
+1251,2026-11-23,Elisa,Google Ads,Proposta,1858.5
+1252,2026-11-23,Diego,Orgânico,Perdido,0.0
+1253,2026-11-23,Elisa,Google Ads,Novo,0.0
+1254,2026-11-23,Ana,Orgânico,Proposta,2415.9
+1255,2026-11-23,Ana,Orgânico,Novo,0.0
+1256,2026-11-23,Bruno,Orgânico,Perdido,0.0
+1257,2026-11-23,Carla,Indicação,Perdido,0.0
+1258,2026-11-23,Diego,Orgânico,Contato feito,0.0
+1259,2026-11-23,Elisa,Google Ads,Novo,0.0
+1260,2026-11-23,Elisa,Google Ads,Contato feito,0.0
+1261,2026-11-23,Diego,Indicação,Ganho,2236.49
+1262,2026-11-23,Elisa,Indicação,Perdido,0.0
+1263,2026-11-24,Carla,Orgânico,Contato feito,0.0
+1264,2026-11-24,Diego,Indicação,Ganho,3122.05
+1265,2026-11-24,Elisa,Orgânico,Contato feito,0.0
+1266,2026-11-24,Carla,Google Ads,Contato feito,0.0
+1267,2026-11-24,Bruno,Orgânico,Perdido,0.0
+1268,2026-11-24,Diego,Meta Ads,Novo,0.0
+1269,2026-11-24,Diego,Orgânico,Contato feito,0.0
+1270,2026-11-24,Bruno,Orgânico,Contato feito,0.0
+1271,2026-11-25,Elisa,Indicação,Novo,0.0
+1272,2026-11-25,Diego,Meta Ads,Ganho,5345.79
+1273,2026-11-25,Diego,Meta Ads,Reunião marcada,0.0
+1274,2026-11-25,Bruno,Meta Ads,Proposta,2931.89
+1275,2026-11-25,Carla,Indicação,Contato feito,0.0
+1276,2026-11-25,Diego,Meta Ads,Reunião marcada,0.0
+1277,2026-11-25,Elisa,Orgânico,Ganho,5232.17
+1278,2026-11-25,Diego,Meta Ads,Perdido,0.0
+1279,2026-11-26,Carla,Google Ads,Novo,0.0
+1280,2026-11-26,Ana,Meta Ads,Proposta,3056.65
+1281,2026-11-26,Carla,Meta Ads,Contato feito,0.0
+1282,2026-11-26,Ana,Indicação,Novo,0.0
+1283,2026-11-26,Diego,Google Ads,Contato feito,0.0
+1284,2026-11-26,Diego,Google Ads,Novo,0.0
+1285,2026-11-26,Ana,Orgânico,Novo,0.0
+1286,2026-11-26,Bruno,Orgânico,Reunião marcada,0.0
+1287,2026-11-26,Bruno,Google Ads,Perdido,0.0
+1288,2026-11-27,Diego,Indicação,Reunião marcada,0.0
+1289,2026-11-27,Diego,Indicação,Reunião marcada,0.0
+1290,2026-11-27,Bruno,Meta Ads,Reunião marcada,0.0
+1291,2026-11-27,Carla,Indicação,Contato feito,0.0
+1292,2026-11-27,Diego,Indicação,Reunião marcada,0.0
+1293,2026-11-27,Carla,Google Ads,Contato feito,0.0
+1294,2026-11-27,Diego,Meta Ads,Perdido,0.0
+1295,2026-11-27,Elisa,Indicação,Novo,0.0
+1296,2026-11-27,Carla,Meta Ads,Reunião marcada,0.0
+1297,2026-11-27,Diego,Indicação,Perdido,0.0
+1298,2026-11-27,Ana,Orgânico,Novo,0.0
+1299,2026-11-27,Bruno,Indicação,Ganho,5495.26
+1300,2026-11-27,Bruno,Indicação,Novo,0.0
+1301,2026-11-27,Bruno,Meta Ads,Reunião marcada,0.0
+1302,2026-11-27,Ana,Indicação,Perdido,0.0
+1303,2026-11-28,Carla,Google Ads,Novo,0.0
+1304,2026-11-28,Carla,Indicação,Novo,0.0
+1305,2026-11-28,Bruno,Indicação,Proposta,1713.33
+1306,2026-11-28,Carla,Google Ads,Reunião marcada,0.0
+1307,2026-11-28,Diego,Indicação,Contato feito,0.0
+1308,2026-11-28,Ana,Orgânico,Proposta,2561.32
+1309,2026-11-28,Bruno,Google Ads,Perdido,0.0
+1310,2026-11-28,Diego,Indicação,Ganho,4565.93
+1311,2026-11-28,Diego,Meta Ads,Novo,0.0
+1312,2026-11-28,Ana,Orgânico,Contato feito,0.0
+1313,2026-11-28,Carla,Orgânico,Contato feito,0.0
+1314,2026-11-28,Ana,Google Ads,Ganho,5689.52
+1315,2026-11-28,Elisa,Indicação,Contato feito,0.0
+1316,2026-11-28,Bruno,Meta Ads,Perdido,0.0
+1317,2026-11-28,Diego,Indicação,Reunião marcada,0.0
+1318,2026-11-29,Ana,Meta Ads,Novo,0.0
+1319,2026-11-29,Diego,Meta Ads,Contato feito,0.0
+1320,2026-11-29,Elisa,Google Ads,Novo,0.0
+1321,2026-11-29,Carla,Orgânico,Contato feito,0.0
+1322,2026-11-29,Bruno,Orgânico,Reunião marcada,0.0
+1323,2026-11-29,Diego,Orgânico,Reunião marcada,0.0
+1324,2026-11-29,Carla,Meta Ads,Perdido,0.0
+1325,2026-11-29,Diego,Google Ads,Proposta,1929.8
+1326,2026-11-29,Carla,Indicação,Ganho,1316.64
+1327,2026-11-29,Carla,Google Ads,Novo,0.0
+1328,2026-11-29,Diego,Meta Ads,Perdido,0.0
+1329,2026-11-29,Elisa,Meta Ads,Reunião marcada,0.0
+1330,2026-11-29,Carla,Google Ads,Novo,0.0
+1331,2026-11-29,Elisa,Google Ads,Perdido,0.0
+1332,2026-11-30,Elisa,Google Ads,Ganho,3681.88
+1333,2026-11-30,Bruno,Meta Ads,Ganho,2011.59
+1334,2026-11-30,Bruno,Google Ads,Contato feito,0.0
+1335,2026-11-30,Bruno,Meta Ads,Reunião marcada,0.0
+1336,2026-11-30,Ana,Google Ads,Reunião marcada,0.0
+1337,2026-11-30,Bruno,Indicação,Novo,0.0
+1338,2026-11-30,Carla,Meta Ads,Novo,0.0
+1339,2026-11-30,Diego,Meta Ads,Novo,0.0
+1340,2026-11-30,Carla,Meta Ads,Proposta,3276.48

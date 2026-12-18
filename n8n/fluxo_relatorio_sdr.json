@@ -1,0 +1,187 @@
+{
+  "name": "Relatório diário de SDR (Bitrix24 → Power BI → e-mail)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 * * 1-5"
+            }
+          ]
+        }
+      },
+      "name": "Todo dia útil às 7h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        300
+      ],
+      "id": "a1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.BITRIX_WEBHOOK_URL }}crm.deal.list.json",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"filter\": { \">=DATE_CREATE\": \"{{ $now.minus({days: 30}).toISODate() }}\" },\n  \"select\": [\"ID\",\"DATE_CREATE\",\"ASSIGNED_BY_ID\",\"SOURCE_ID\",\"STAGE_ID\",\"OPPORTUNITY\"]\n}",
+        "options": {}
+      },
+      "name": "Buscar negócios no Bitrix24",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        300
+      ],
+      "id": "a2"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Traduz os campos do Bitrix24 para nomes simples.\n// STAGE_ID e ASSIGNED_BY_ID variam em cada conta: ajuste o mapa abaixo.\nconst ETAPAS = { NEW: 'Novo', PREPARATION: 'Contato feito', PREPAYMENT_INVOICE: 'Reunião marcada',\n  EXECUTING: 'Proposta', WON: 'Ganho', LOSE: 'Perdido' };\nconst SDRS = { '1': 'Ana', '2': 'Bruno', '3': 'Carla', '4': 'Diego', '5': 'Elisa' };\nconst negocios = $input.first().json.result || [];\nreturn negocios.map(d => ({ json: {\n  id_negocio: d.ID,\n  data_criacao: d.DATE_CREATE,\n  sdr: SDRS[d.ASSIGNED_BY_ID] || d.ASSIGNED_BY_ID,\n  origem: d.SOURCE_ID,\n  etapa: ETAPAS[d.STAGE_ID] || d.STAGE_ID,\n  valor: Number(d.OPPORTUNITY || 0),\n}}));"
+      },
+      "name": "Padronizar campos",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ],
+      "id": "a3"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Recebe os negócios do Bitrix24 e calcula os indicadores por SDR.\n// Mesma lógica de python/resumo_sdr.py.\nconst AVANCOU = ['Reunião marcada', 'Proposta', 'Ganho'];\nconst porSdr = {};\nfor (const item of $input.all()) {\n  const n = item.json;\n  const sdr = n.sdr || 'Sem SDR';\n  porSdr[sdr] ??= { sdr, leads: 0, reunioes: 0, vendas: 0, receita: 0 };\n  const s = porSdr[sdr];\n  s.leads += 1;\n  if (AVANCOU.includes(n.etapa)) s.reunioes += 1;\n  if (n.etapa === 'Ganho') { s.vendas += 1; s.receita += Number(n.valor || 0); }\n}\nreturn Object.values(porSdr).map(s => ({ json: {\n  ...s,\n  receita: Math.round(s.receita * 100) / 100,\n  taxa_reuniao: +(s.reunioes / s.leads * 100).toFixed(1),\n  conversao: +(s.vendas / s.leads * 100).toFixed(1),\n}}));"
+      },
+      "name": "Calcular indicadores",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        300
+      ],
+      "id": "a4"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.powerbi.com/v1.0/myorg/groups/{{ $env.PBI_WORKSPACE_ID }}/datasets/{{ $env.PBI_DATASET_ID }}/refreshes",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "oAuth2Api",
+        "options": {}
+      },
+      "name": "Atualizar painel no Power BI",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        880,
+        180
+      ],
+      "id": "a5",
+      "notes": "Credencial OAuth2 do Azure configurada no n8n, nunca no JSON."
+    },
+    {
+      "parameters": {
+        "jsCode": "const linhas = $input.all().map(i => i.json)\n  .sort((a, b) => b.receita - a.receita)\n  .map(s => `<tr><td>${s.sdr}</td><td>${s.leads}</td><td>${s.reunioes}</td><td>${s.vendas}</td><td>R$ ${s.receita.toLocaleString('pt-BR')}</td><td>${s.conversao}%</td></tr>`)\n  .join('');\nconst html = `<h2>Relatório diário de SDR</h2>\n<table border=\"1\" cellpadding=\"6\"><tr><th>SDR</th><th>Leads</th><th>Reuniões</th><th>Vendas</th><th>Receita</th><th>Conversão</th></tr>${linhas}</table>\n<p>Painel atualizado no Power BI.</p>`;\nreturn [{ json: { html } }];"
+      },
+      "name": "Montar e-mail",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        420
+      ],
+      "id": "a6"
+    },
+    {
+      "parameters": {
+        "fromEmail": "={{ $env.EMAIL_REMETENTE }}",
+        "toEmail": "={{ $env.EMAIL_GESTORES }}",
+        "subject": "=Relatório de SDR, {{ $now.toFormat('dd/MM') }}",
+        "emailFormat": "html",
+        "html": "={{ $json.html }}",
+        "options": {}
+      },
+      "name": "Enviar para gestores",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1100,
+        420
+      ],
+      "id": "a7"
+    }
+  ],
+  "connections": {
+    "Todo dia útil às 7h": {
+      "main": [
+        [
+          {
+            "node": "Buscar negócios no Bitrix24",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Buscar negócios no Bitrix24": {
+      "main": [
+        [
+          {
+            "node": "Padronizar campos",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Padronizar campos": {
+      "main": [
+        [
+          {
+            "node": "Calcular indicadores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calcular indicadores": {
+      "main": [
+        [
+          {
+            "node": "Atualizar painel no Power BI",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Montar e-mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Montar e-mail": {
+      "main": [
+        [
+          {
+            "node": "Enviar para gestores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Sao_Paulo"
+  },
+  "meta": {
+    "note": "Versão de demonstração. Sem credenciais: URLs e e-mails vêm de variáveis de ambiente."
+  }
+}
